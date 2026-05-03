@@ -1,0 +1,147 @@
+{
+  "selectorOptions": [
+    {
+      "provider": "OpenAI",
+      "modelId": "gpt-5.5",
+      "pricingId": "openai-gpt-5-5-standard",
+      "modelDisplay": "GPT-5.5",
+      "recommendedUse": "High-quality agentic workflows",
+      "defaultCacheRate": 0.7,
+      "qualityTier": "High",
+      "costTier": "High",
+      "notes": "Use for complex analysis, legal, executive reasoning."
+    },
+    {
+      "provider": "OpenAI",
+      "modelId": "gpt-5.4",
+      "pricingId": "openai-gpt-5-4-standard",
+      "modelDisplay": "GPT-5.4",
+      "recommendedUse": "Balanced company workflows",
+      "defaultCacheRate": 0.65,
+      "qualityTier": "High",
+      "costTier": "Medium-high",
+      "notes": "Good base comparison."
+    },
+    {
+      "provider": "OpenAI",
+      "modelId": "gpt-5.4-mini",
+      "pricingId": "openai-gpt-5-4-mini-standard",
+      "modelDisplay": "GPT-5.4 mini",
+      "recommendedUse": "Default cost-sensitive work",
+      "defaultCacheRate": 0.6,
+      "qualityTier": "Medium",
+      "costTier": "Low",
+      "notes": "Good default for many internal workflows."
+    },
+    {
+      "provider": "OpenAI",
+      "modelId": "gpt-5.4-nano",
+      "pricingId": "openai-gpt-5-4-nano-standard",
+      "modelDisplay": "GPT-5.4 nano",
+      "recommendedUse": "Simple routing/extraction/admin",
+      "defaultCacheRate": 0.5,
+      "qualityTier": "Low-medium",
+      "costTier": "Very low",
+      "notes": "Use for simple high-volume tasks."
+    },
+    {
+      "provider": "OpenAI",
+      "modelId": "gpt-5.3-chat-latest",
+      "pricingId": "openai-gpt-5-3-chat-latest-standard",
+      "modelDisplay": "GPT-5.3 chat latest",
+      "recommendedUse": "ChatGPT-style non-coding work",
+      "defaultCacheRate": 0.7,
+      "qualityTier": "High",
+      "costTier": "Medium-high",
+      "notes": "Good comparator to Codex."
+    },
+    {
+      "provider": "OpenAI",
+      "modelId": "gpt-5.3-codex",
+      "pricingId": "openai-gpt-5-3-codex-standard",
+      "modelDisplay": "GPT-5.3 Codex",
+      "recommendedUse": "Coding/repo agent benchmark",
+      "defaultCacheRate": 0.87,
+      "qualityTier": "High",
+      "costTier": "Medium-high",
+      "notes": "Use current session benchmark here."
+    },
+    {
+      "provider": "Anthropic",
+      "modelId": "claude-opus-4-7",
+      "pricingId": "anthropic-claude-opus-4-7-standard",
+      "modelDisplay": "Claude Opus 4.7",
+      "recommendedUse": "Highest-complexity reasoning",
+      "defaultCacheRate": 0.65,
+      "qualityTier": "Very high",
+      "costTier": "High",
+      "notes": "New tokenizer may use more tokens."
+    },
+    {
+      "provider": "Anthropic",
+      "modelId": "claude-sonnet-4-6",
+      "pricingId": "anthropic-claude-sonnet-4-6-standard",
+      "modelDisplay": "Claude Sonnet 4.6",
+      "recommendedUse": "Default Claude agentic work",
+      "defaultCacheRate": 0.65,
+      "qualityTier": "High",
+      "costTier": "Medium-high",
+      "notes": "Strong default."
+    },
+    {
+      "provider": "Anthropic",
+      "modelId": "claude-sonnet-4-5",
+      "pricingId": "anthropic-claude-sonnet-4-5-standard",
+      "modelDisplay": "Claude Sonnet 4.5",
+      "recommendedUse": "Default Claude agentic work",
+      "defaultCacheRate": 0.65,
+      "qualityTier": "High",
+      "costTier": "Medium-high",
+      "notes": "Stable comparator."
+    },
+    {
+      "provider": "Anthropic",
+      "modelId": "claude-haiku-4-5",
+      "pricingId": "anthropic-claude-haiku-4-5-standard",
+      "modelDisplay": "Claude Haiku 4.5",
+      "recommendedUse": "Cost-sensitive Claude work",
+      "defaultCacheRate": 0.55,
+      "qualityTier": "Medium",
+      "costTier": "Low",
+      "notes": "Use for simpler workflows."
+    },
+    {
+      "provider": "Google",
+      "modelId": "gemini-3.1-pro-preview",
+      "pricingId": "google-gemini-3-1-pro-preview-standard",
+      "modelDisplay": "Gemini 3.1 Pro Preview",
+      "recommendedUse": "High-intelligence Gemini workflows",
+      "defaultCacheRate": 0.65,
+      "qualityTier": "High",
+      "costTier": "Medium-high",
+      "notes": "Has long-context pricing above 200k tokens."
+    },
+    {
+      "provider": "Google",
+      "modelId": "gemini-3-flash-preview",
+      "pricingId": "google-gemini-3-flash-preview-standard",
+      "modelDisplay": "Gemini 3 Flash Preview",
+      "recommendedUse": "Fast balanced Gemini workflows",
+      "defaultCacheRate": 0.6,
+      "qualityTier": "Medium-high",
+      "costTier": "Low",
+      "notes": "Good base Gemini model."
+    },
+    {
+      "provider": "Google",
+      "modelId": "gemini-3.1-flash-lite-preview",
+      "pricingId": "google-gemini-3-1-flash-lite-preview-standard",
+      "modelDisplay": "Gemini 3.1 Flash-Lite Preview",
+      "recommendedUse": "High-volume low-cost workflows",
+      "defaultCacheRate": 0.55,
+      "qualityTier": "Medium",
+      "costTier": "Very low",
+      "notes": "Designed for high-volume tasks."
+    }
+  ]
+}

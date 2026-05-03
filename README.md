@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Agentic AI Cost Simulator
+
+Interactive simulator for estimating company-wide LLM API costs across providers, models, and workload assumptions.
+
+The app models monthly token usage and projects cost based on:
+- workforce size and adoption,
+- workflow token profiles,
+- cache and retry rates,
+- agentic and verbosity multipliers,
+- pricing mode (`Standard`, `Batch`, `Long context`).
+
+## Features
+
+- Scenario presets for quick what-if analysis.
+- Provider + model selector with pricing-mode overrides.
+- Adjustable operational assumptions via sliders.
+- Cost outputs: monthly, annualized, cache savings, and per-active-user.
+- Charts for month-by-month trends.
+- Provider/model comparison table using shared assumptions.
+
+## Tech Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- Recharts
+- Radix UI primitives + local UI components
+
+## Project Structure
+
+- `app/page.tsx` - loads simulator data and renders the dashboard.
+- `components/SimulatorDashboard.tsx` - main UI and state orchestration.
+- `lib/simulator.ts` - core token and cost simulation logic.
+- `lib/types.ts` - domain types for pricing, scenarios, workflows, and outputs.
+- `docs/data/*.json` - pricing, scenarios, workflows, model selector, and benchmarks seed data.
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Run the development server:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+pnpm dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Then open [http://localhost:3000](http://localhost:3000).
 
-## Learn More
+## Available Scripts
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+pnpm dev    # start local dev server
+pnpm build  # create production build
+pnpm start  # run production server
+pnpm lint   # run ESLint
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Data Notes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The simulator is currently data-driven from local JSON files under `docs/data/`.
+To update assumptions or benchmarked prices, edit those files and reload the app.

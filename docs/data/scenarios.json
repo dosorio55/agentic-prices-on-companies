@@ -1,0 +1,25 @@
+{
+  "scenarios": [
+    {
+      "id": "base",
+      "name": "Base",
+      "employees": 100,
+      "adoptionRate": 0.4,
+      "tasksPerActiveWorkerPerDay": 1,
+      "workdaysPerMonth": 21,
+      "projectionMonths": 12,
+      "monthlyUsageGrowthRate": 0.07,
+      "workflowId": "research",
+      "modelId": "openai-gpt-5-4-mini-standard",
+      "cacheRate": 0.6,
+      "retryRate": 0.1,
+      "agenticMultiplier": 1.6,
+      "outputVerbosityMultiplier": 1,
+      "provider": "OpenAI",
+      "providerModelSelection": {
+        "provider": "OpenAI",
+        "pricingId": "openai-gpt-5-4-mini-standard"
+      }
+    }
+  ]
+}
